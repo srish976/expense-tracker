@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Expense Tracker</h1>
+
+    <section class="summary">
+      <h2>Total spent: ₹<span id="total">0</span></h2>
+    </section>
+
+    <section class="form-section">
+      <h2>Add an expense</h2>
+      <form id="expense-form">
+        <input type="text" id="title" placeholder="What did you spend on?" required>
+        <input type="number" id="amount" placeholder="Amount" min="1" required>
+        <select id="category">
+          <option value="Food">Food</option>
+          <option value="Travel">Travel</option>
+          <option value="Shopping">Shopping</option>
+          <option value="Bills">Bills</option>
+          <option value="Other">Other</option>
+        </select>
+        <input type="date" id="date" required>
+        <button type="submit">Add expense</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Your expenses</h2>
+      <select id="filter">
+        <option value="All">All categories</option>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Bills">Bills</option>
+        <option value="Other">Other</option>
+      </select>
+      <ul id="expense-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
