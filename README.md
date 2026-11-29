@@ -4,8 +4,7 @@ A simple web app to record expenses, see the total, and filter by category. Buil
 
 **Live demo:** https://srish976.github.io/expense-tracker/
 
-
-
+![Expense Tracker screenshot](screenshot.png)
 
 ## Features
 
@@ -29,3 +28,4 @@ HTML, CSS, JavaScript (DOM manipulation, events, localStorage), GitHub Pages
 - Edit an existing expense
 - Chart of spending by category
 - Monthly summary
+- 
