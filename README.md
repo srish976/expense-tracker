@@ -28,4 +28,3 @@ HTML, CSS, JavaScript (DOM manipulation, events, localStorage), GitHub Pages
 - Edit an existing expense
 - Chart of spending by category
 - Monthly summary
-- 
